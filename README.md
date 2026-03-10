@@ -1,4 +1,4 @@
-# AWS helpers
+# Azure helpers
 
 My collection of Azure helper scripts. These are scripts
 that I have written over the years that I find frequently useful.
